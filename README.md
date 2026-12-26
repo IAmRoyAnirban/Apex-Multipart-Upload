@@ -62,4 +62,4 @@ This solution uses an Apex Trigger to handle the upload of files. The trigger pr
 Feel free to fork this repository and contribute by submitting issues or pull requests. If you encounter any issues or need additional features, please raise a GitHub issue.
 
 ### License
-This project is licensed under the MIT License - see the [LICENSE file](https://github.com/IAm-RoyAnirban/Apex-Multipart-Upload/blob/main_branch/LICENSE) for more details.
+This project is licensed under the MIT License - see the [LICENSE file](https://github.com/IAmRoyAnirban/Apex-Multipart-Upload/blob/main_branch/LICENSE) for more details.
